@@ -42,23 +42,17 @@ Marc works at the R&D department at Microsoft, taking part in developing new har
 ```
 Year 1: Develop and build prototype
 	Q1: Implement 3 of 8 functionalities  (heartbeat, blood pressure, temperature)
-	Q2: Implement 4 of 8 functionalities (steps, sleep cycles/time slept, calories burnt) 
-	       Secure angel funding; Target: $500,000
+	Q2: Implement 4 of 8 functionalities (steps, sleep cycles/time slept, calories burnt) and secure angel funding; Target: $500,000
 	Q3: Build prototype device and conduct tests; Target success rate: 80%
 	Q4: Build 2nd prototype device and conduct tests; Target success rate: 90%
 Year 2: Start selling device
-	Q1: Secure Round A investment using model; Target: $1,000,000
-	     Build 2nd prototype device and conduct tests; Target success rate: 90%
+	Q1: Secure Round A investment using model; Target: $1,000,000 and build 2nd prototype device and conduct tests; Target success rate: 90%
 	Q2: Start sales/Get device onto the market: Produce and place 25,000 units
-	Q3: Promote product on 5 platforms  and secure 2 cooperations
-	     Sell 10,000 units
-	Q4: Secure investments to the order of $2,000,000
-	     Sell 25,000 units
-Year 3: Break even
-	Develop and sell new models
-	Q1: Produce 2 new models based on market feedback
-	     Secure 2 new cooperations
-	Q2: Achieve cumulative sales of 100,000 units for all models                                       		    Promote product on 3 new forums
+	Q3: Promote product on 5 platforms  and secure 2 cooperations and sell 10,000 units
+	Q4: Secure investments to the order of $2,000,000 and sell 25,000 units
+Year 3: Break even and develop and sell new models
+	Q1: Produce 2 new models based on market feedback and secure 2 new cooperations
+	Q2: Achieve cumulative sales of 100,000 units for all models and promote product on 3 new forums
 	Q3: Sell 100,000 units
 	Q4: Sell 100,000 units
 ```
