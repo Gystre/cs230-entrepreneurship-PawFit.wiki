@@ -22,7 +22,7 @@ Mission = Make it easier than ever to manage the going ons of your pet’s life 
 * comarketing with pet toymaker
 
 # D. Teams
-![unnamed](https://user-images.githubusercontent.com/37854809/201177695-6bc4264b-3cb2-451b-ba06-dcfdd03154df.jpg)
+<img src="https://user-images.githubusercontent.com/37854809/201177695-6bc4264b-3cb2-451b-ba06-dcfdd03154df.jpg" width="50%" />
 
 ## Kyle
 Kyle is a student at California State University East Bay majoring in Computer Science. He programs mainly as a hobby and is capable of a little bit of graphic design when it’s necessary. Specializing in full stack development, Kyle will be able to create the backend infrastructure that PawFit will rely on as well as the main website which it will be distributed through. All the while scaling up the aforementioned services to thousands of concurrent users to ensure that product launch and continued use afterwards will be as smooth and bug free as possible.
