@@ -2,13 +2,13 @@
 PawFit
 
 # B. Long-Term Vision Statement
-1. What are the goals
+## 1. What are the goals
 A breakthrough in animal, specifically pet, health through our easy to use “smart” collar that can be worn by household pets that tracks various indices and notifies pet owners of any abnormalities so pets can receive care in time.
 
-2. Where did your idea come from?
+## 2. Where did your idea come from?
 It’s easy to remember when your pet should exercise or should be eating but managing what they should be doing and when in order to keep an optimum level of health is a big hassle. It either requires deep knowledge of the species and breed of your pet or complicated spreadsheets along with a visit to a relevant pet doctor to make any sense of it. A collar that can track those things for you and send it to an app that tells you how you should modify your current routine would save time for the owner and give the pet a healthier life.
 
-3. What is the purpose, values and mission? 
+## 3. What is the purpose, values and mission? 
 Purpose = reduce the complexity in understanding and unlocking a better life for your pet
 Values = pet centered and human readable
 Mission = Make it easier than ever to manage the going ons of your pet’s life to make sure they can live a long and comfortable life.
