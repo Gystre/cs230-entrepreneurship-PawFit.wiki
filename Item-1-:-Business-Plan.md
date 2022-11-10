@@ -65,11 +65,7 @@ Year 3: Break even
 
 A related case study of a closest potential competitor to our product is Dog Collar Boutique. It was created in April 2008 and was an online marketplace that sold and shipped high quality dog collars around the world. The founders, Brian Lewis and Robert Taylor under the name of PrairieWeb, ran a Google market analysis and noticed that the dog collar market was fragmented with just a handful of sites selling dog collars with questionable quality so they quickly seized the opportunity and established the site as fast as they could. There were a few main keys to their success. The first of which was leveraging social media marketing to let people know about it. They would create a facebook page for the community to talk about their website and buy ads on facebook that would lead potential customers to the site. Another strategy they used was optimizing their site with search engine optimization which is using certain keywords and phrases throughout the site so that when someone types “dog collar” in Google, their site will be at the top of the search results. 
 
-<br />
-
 From this case study, it’s easy to see that good marketing is just as important as a good product so our company will need to make sure that we invest a decent portion into digital marketing. Creating accounts with today’s social media platforms such as Instagram and Twitter and purchasing ad campaigns on Facebook will be important to getting our initial few customers. Engineering our site’s wording and associated keywords for search engine optimization will also be very important to make sure we stay at the top of related searches and are not overshadowed by other companies.
-
-<br />
 
 To differentiate ourselves from other companies in the field, we will make use of artificial intelligence to create and enhance our insights on the pet based on the information the collar has collected. Using various machine learning models on the data, we will be able to accurately predict how much food the pet should be consuming, optimal sleep and wake up times, and exercise. Keeping these models “on the edge” by serving them through a distributed network of servers around the world ensures that these insights are available to the user instantly regardless of their device computing power anywhere they are.
 
