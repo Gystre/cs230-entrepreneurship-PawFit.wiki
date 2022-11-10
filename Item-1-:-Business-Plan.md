@@ -69,3 +69,6 @@ From this case study, it’s easy to see that good marketing is just as importan
 
 To differentiate ourselves from other companies in the field, we will make use of artificial intelligence to create and enhance our insights on the pet based on the information the collar has collected. Using various machine learning models on the data, we will be able to accurately predict how much food the pet should be consuming, optimal sleep and wake up times, and exercise. Keeping these models “on the edge” by serving them through a distributed network of servers around the world ensures that these insights are available to the user instantly regardless of their device computing power anywhere they are.
 
+# F. Slogan
+Providing a better life for pets
+
