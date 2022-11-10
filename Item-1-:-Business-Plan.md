@@ -22,25 +22,24 @@ Mission = Make it easier than ever to manage the going ons of your pet’s life 
 * comarketing with pet toymaker
 
 # D. Teams
-## Kyle
 <img src="https://user-images.githubusercontent.com/37854809/201177695-6bc4264b-3cb2-451b-ba06-dcfdd03154df.jpg" width="40%" />
 
+## Kyle
 Kyle is a student at California State University East Bay majoring in Computer Science. He programs mainly as a hobby and is capable of a little bit of graphic design when it’s necessary. Specializing in full stack development, Kyle will be able to create the backend infrastructure that PawFit will rely on as well as the main website which it will be distributed through. All the while scaling up the aforementioned services to thousands of concurrent users to ensure that product launch and continued use afterwards will be as smooth and bug free as possible.
-
-## Jaishnoor
 
 <img src="https://user-images.githubusercontent.com/37854809/201179796-e53b9c84-0ef0-45bc-8139-b855bbda08cf.png" width="40%" />
 
+## Jaishnoor
 Jaishnoor is a Computer Science major at California State University East Bay with a special interest in cybersecurity and game design. With six plus years of programming experience and a knack for isolating and removing bugs, Jaishnoor will not only be an integral part of the development team for PawFit, but also an indispensable core member of the startup thanks to leadership and organizational skills honed through real-life experiences.
 
-## Shanzay
 <img src="https://user-images.githubusercontent.com/37854809/201177718-0dbe7257-b093-4b4d-8449-2daea870a815.jpg" width="40%" />
 
+## Shanzay
 Shanzay is a Computer Science major at California State University East bay. His areas of  interests are mainly towards Artificial intelligence and computer networking. Shanzay will use this knowledge, along with his other team members, to make PawFit a product of quality. Shanzay would also make sure that all experimentation methodologies are met properly, and give ideas about how to enhance the product even more.
 
-## Marc
 <img src="https://user-images.githubusercontent.com/37854809/201177760-d6d83832-2612-42d3-97fd-def85e8cecda.jpg" width="40%" />
 
+## Marc
 Marc works at the R&D department at Microsoft, taking part in developing new hardware. He is also a student at California State University East Bay majoring in Computer Science. He is tech-savvy in both hardware and software. With good knowledge of hardware, Marc will apply his experience in designing the PawFit product. He and other engineer members also work together to ensure software and hardware working smoothly as well as product improvement.
 
 # E. Strategy
