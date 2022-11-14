@@ -1,6 +1,6 @@
 # A. Experimentation
 
-**OKR - Year 1: Develop and build prototype**
+## OKR - Year 1: Develop and build prototype
 1. Implement 3 of 8 functionalities  (heartbeat, blood pressure, temperature)
 2. Implement 4 of 8 functionalities (steps, sleep cycles/time slept, calories burnt)
 
