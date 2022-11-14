@@ -1,0 +1,16 @@
+# A. Core Values
+Passionate: We are passionate about our cause, namely, bringing pet health to the forefront with technology by giving it the importance it deserves and not being a mere afterthought. We care about the animals, and if our device can bring down health costs by giving early warnings thereby leading to more pets receiving timely treatment, we consider it a huge success.
+
+Perseverant: We see many challenges in our journey, technical and otherwise. But here at PawFit, we don’t get bogged down by them. Each challenge will become a stepping stone to new heights as we work together to overcome obstacles.
+
+Pioneering/ cutting edge/ creative: We see ourselves at the forefront of future technological development. We have a robust R&D culture where we give innovative ideas the support and resources they need to reach maturity. We see ourselves pioneering new advances in technology that will become the basis for the future.
+
+Collaborative: We believe in collaboration as the key to success and thus, at PawFit, one can expect to work with their colleagues and not against them. We believe that when great minds get together, success is inevitable.
+
+# B. Motivation
+There are a few things that we would love to see in our company culture beginning with teamwork, encouraging our employees to be able to work with each other is the first step in building a safe environment where people won’t be afraid to speak out. Which leads to our second thing which is communication. Employees being able to communicate that someone has too much work or too little, stuck on a problem, or doesn’t know what to do next is imperative to spreading out the workload to reduce stress and frustration while also staying productive. The final thing we would like to see in our company culture is the desire to solve challenging problems. We want to see people reach and achieve above and beyond what they thought was possible and in order to achieve this, our employees shouldn’t be afraid to take on and tackle hard problems.
+
+A few things that we fear will sprout in our company culture is stress and burnout. Starting a new company, especially in a place like the Bay Area the epicenter of startup culture, is incredibly stressful and requires 100% from everyone involved in order to get it off the ground. The immense workload everyday might cause burnout especially in our older employees who don’t have as much energy as the rest of us. To help mitigate this, we believe we should space out plans and work to make sure that the amount of work we expect done every month is reasonably doable despite emergencies or other unexpected setbacks. One other thing we fear is micromanagement from upper leadership. Being a startup we’re going to be hiring a lot of very ambitious people who want this company to succeed as much as we do which could lead to people in higher positions trying a little too hard to ensure that the people they are managing are giving their all. To help prevent this we need to make sure that we hire the right people who know the limits of themselves and the people around them as well as keeping the team as bare bones as possible to avoid these management issues and focus on getting the product out the door.
+
+# C. Summary
+Passionate, Perseverant, Pioneering, Collaborative, Comfortable, Creative
