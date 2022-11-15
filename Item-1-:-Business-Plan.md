@@ -20,7 +20,7 @@ Mission = Make it easier than ever to manage the going ons of your pet’s life 
 
 # C. External opportunities that exist
 * External marketing: PetSmart, PetCo, and pet toymakers
-* Conference to present product: AVMA conferences, CVMA conferences etc.
+* Conference to present product: American Veterinary Medical Association (AVMA) conferences, California Veterinary Medical Association (CVMA) conferences etc.
 * comarketing with pet toymaker
 
 # D. Teams
