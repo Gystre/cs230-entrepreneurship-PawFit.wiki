@@ -10,7 +10,9 @@ It’s easy to remember when your pet should exercise or should be eating but ma
 
 ## 3. What is the purpose, values and mission? 
 Purpose = reduce the complexity in understanding and unlocking a better life for your pet
+
 Values = pet centered and human readable
+
 Mission = Make it easier than ever to manage the going ons of your pet’s life to make sure they can live a long and comfortable life.
 
 1) How does the product make it easier to take care of pets?
