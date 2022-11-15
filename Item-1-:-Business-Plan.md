@@ -19,9 +19,8 @@ Mission = Make it easier than ever to manage the going ons of your pet’s life 
 2) How does the product improve the pet’s health?
 
 # C. External opportunities that exist
-* External marketing: PetSmart, PetCo, and pet toymakers
+* External marketing with PetSmart, PetCo, and pet toymakers
 * Conference to present product: American Veterinary Medical Association (AVMA) and California Veterinary Medical Association (CVMA) conferences
-* comarketing with pet toymaker
 
 # D. Teams
 ## Kyle
