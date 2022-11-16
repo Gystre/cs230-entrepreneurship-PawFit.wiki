@@ -27,4 +27,3 @@ Inventor Marian Rogers Croak is currently a Vice President of Engineering at [Go
 **Jonathan Bensamoun**
 
 Jonathan Bensamoun is the founder and CEO of Fi, a company that creates smart dog collars [4]. With an education in business and computer science we can be sure that he will be familiar with the fundamentals in the hardware, software, and other services that go into a product like a smart collar. He would be a great asset to the team, helping us create a prototype quickly while keeping costs down so we can get it out the door as soon as possible. This, along with his long work history as a Product Manager with companies like Square and Shopkeep ensures that he will also have extensive experience improving and marketing products with no matter our budget.
-https://www.linkedin.com/in/jonathanbensamoun/
