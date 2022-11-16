@@ -61,8 +61,7 @@ Furthermore, we will ask a survey with specific/directed questions:
 
 To test our OKRs for year 2, we would do the following two experiments.
 
-Experiment 1:
-
+### Experiment 1:
 The experiment in this case would be to do an analysis of the data on social media like facebook, and twitter. The tool we’ll use to create this experiment is data analyzation software. We hypothesize that the more likes, and comments the product will get, the more will be the demand for our product.
 
 We will look at the data and try to answer the following questions:
@@ -72,8 +71,7 @@ We will look at the data and try to answer the following questions:
 2. How many likes and comments each post got?
 3. What type of post received the most interactions?
 
-Experiment 2:
-
+### Experiment 2:
 The second experiment for this would be to analyze the effect of our tie-ups with partners. The main tool we will need for these experiments is software for data collection and analysis. The two kinds of partner entities would be those that collaborate with us in designing models and those that we cooperate with for selling the product. For both kinds of partners, the goal of the experiment is to find out which partnerships were the most successful and why. For the first kind, we will look at our data and examine the following questions:
 
 1. What function/feature was used most/ least?
