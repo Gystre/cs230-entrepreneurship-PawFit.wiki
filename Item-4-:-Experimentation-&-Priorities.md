@@ -1,27 +1,75 @@
 # A. Experimentation
 
-## OKR - Year 1: Develop and build prototype
+## OKR - Year 1 Q1 and Q2: Develop and build prototype
 1. Implement 3 of 8 functionalities  (heartbeat, blood pressure, temperature)
 2. Implement 4 of 8 functionalities (steps, sleep cycles/time slept, calories burnt)
 
-To test our OKRs for year 1 we will create a basic working prototype of the device. The experiment in this case would be to test the physical functionalities of the product. We would carry this experiment out by testing this device on ourselves, which would measure our heart beat, steps, sleep cycles, blood pressure, temperature, and calories burnt throughout the whole day. Then, we would create a prototype, which would include a conductor as well as other sensors to measure the heart beat and blood pressure of the pet. We would also develop an AI to help us track and predict the data coming from the sensors like steps, sleep cycles/time slept, and calories burnt. The tools we will use would be to collect the data of 100 people since human data is much easier to obtain and understand. We would also need an electronic spreadsheet like excel or google sheets to keep track of the normal and all the abnormal values so that if our device detects any anomalies in any of the components, we’ll be able to know what went wrong and why.
+The first experiment in this case would be to test the functionalities of the product. We would carry this experiment out by testing this device on ourselves, which would measure our heart beat, steps, sleep cycles, blood pressure, temperature, and calories burnt throughout the whole day. We would also test the accuracy of our AI by running various data through it. This data will be the relevant health data for humans instead of animals since that would be easier to generate/ obtain. We will run all kinds of data (normal, anomalous, red herrings etc.) through our AI to train and test it.
 
-## OKR - Year 1 and 2
+## OKR - Year 1 Q3 and Q4
 1. Build prototype device and conduct tests; Target success rate: 80%
 2. Build 2nd prototype device and conduct tests; Target success rate: 90%
 
-To test our OKRs for year 1 and 2, we would be creating multiple prototypes, and then testing them for success rates. The experiment in this case would be to cut costs on the device for mass production and checking for quality assurance on each produced product. We can ensure quality control by utilizing both human and software validation to catch any bad devices. Some of the tests would include product stability, accuracy, safety, durability, and battery life while being hooked up to various synthetic tests. We would also make sure everything is done in a way that minimizes cost by building the prototype with cheap chinese parts and 3D printing. Furthermore, we would also partner with animal shelter homes so we can test the device on a larger number of animals, this way we can further our accuracy of the product. The tools we will use would be human physical inspection of the product, as well as factories inspecting our product with their advanced machinery.
+Experiment 1:
+The experiment in this case would be to test the accuracy of the AI in our prototypes. 
+The main tool would be a prototype, which would include a conductor as well as other sensors to measure the heart beat and blood pressure of the pet, as well as our AI working at the edge to analyze data. 
+The goal is to get an 80% success rate.
+We hypothesize that >75% of the projected 25,000 manufactured collars will work once they get to the customer. 
+We intend to do the experiment in a similar fashion to Year 1 Q 1,2 but this time, on datasets from 1000 different animals, with the following sample distribution:
+```
+500 cats - A 50% rural
+         -B 50% urban
+500 dogs - A 50% rural
+         -B 50% urban
+         -C 50% large breeds
+         - D 50% small breeds
+With at least 25% intersection between A and C, A and D, B and C, B and D
+```
+Other than the questions asked for Year 1 Q1,2, i.e., software validation, we will also test our core hardware and  analyze data about the device itself to test the following things:
 
-## OKR - Year 2: Start selling device
+1. Stability
+2. Safety
+3. Durability
+4. Battery life
+
+To accomplish production of the product, we can contract Chinese factories to minimize cost while maximizing quality, and also use 3D printing. Furthermore, we would also partner with animal shelter homes so we can test the device on a larger number of animals, this way we can further our accuracy of the product. 
+
+## OKR - Year 2 Q3: Start selling device
 1. Start sales/Get device onto the market: Produce and place 25,000 units
 2. Sell 10,000 units
 
-To test our OKRs for year 2, we would start getting ready to showcase our product in the market. The experiment in this case would see how many prototypes are being created, and how many are being sold. To accomplish rapid production of the product, we can contract Chinese factories. We can also have discounts, and specific sales while marketing our product so that it attracts more people. Plus, we would also offer free shipping for people who order our product online. The tools we would use are the machines in the factories to manufacture our product at an efficient rate, and fast shipping services would also be used.
+To test our OKRs for year 2, our experiment would be to gather customer feedback to see what people liked and what they didn’t like about the experience. The tools we’ll use to create these experiments are survey tools like SurveyMonkey and data analyzing software to process the survey data. Once they purchase, it we can collect customer feedback about the product through a variety of different surveys when they purchase it:
+Open ended survey (Once they buy it)
 
-## OKR - Year 2: Start selling device
+1. Rate their satisfaction out of 5 stars
+2. 20 word feedback
+
+Furthermore, we will ask a survey with specific/directed questions:
+1. What was your favorite feature of the product?
+2. What did you not like about the product?
+3. How satisfied are you with the price of the product?
+4. How important were price considerations in buying/not buying the product?
+5. Did you have any safety concerns before buying the product?
+6. Did you face any safety issues after buying the product?
+7. What was the deciding factor in buying/not buying the product? (ask as applicable)
+8. Would you recommend the product to others?
+9. What function do we need to improve the most?
+
+
+## OKR - Year 2 Q4: Start selling device
 1. Promote product on 5 platforms and secure 2 cooperations
 
-To test our OKRs for year 2, we would be ready to sell our product. The experiment in this case would be to do an experiment post on social media like facebook, and twitter, and keep track of how many likes and comments each post gets. The more likes, and comments the product will get, the more will be the demand for our product. Another experiment for this would be to pitch our product with two other major corporations like PetSmart, PetCo in order to secure further funding and advertising. Furthermore, we can also make a separate link, where we can inform people about our device, like what is the most popular collar size, who wants to buy the product, and how this device helps regulate your pet's health. The link can also be used to connect customers with our customer support, so customers can interact live with our support team to learn more about the product. Hence, our support team can help guide them to pick the best collar size. The tools we will use would be social media platforms to advertise our product.
+To test our OKRs for year 2, we would do the following two experiments.
+Experiment 1:
+The experiment in this case would be to do an analysis of the data on social media like facebook, and twitter. The tool we’ll use to create this experiment is data analyzation software. We hypothesize that the more likes, and comments the product will get, the more will be the demand for our product.
+
+We will look at the data and try to answer the following questions:
+1. What was the most effective social media platform?
+     a. Where did we get the most interaction?
+     b. Which platform brought the most traffic to our product website?
+2. How many likes and comments each post got?
+3. What type of post received the most interactions?
+
 
 # B. Priorities
 The experiment we would test first would be experimenting on humans, since human data is much easier to obtain, and understand. This way, we can test the accuracy of the software itself, before we finalize our final result. I think testing this experiment first would give us a clear picture about how much of our desired goal is actually achieved. Therefore, when the product is ready to be sold in the market, it has no flaws.
