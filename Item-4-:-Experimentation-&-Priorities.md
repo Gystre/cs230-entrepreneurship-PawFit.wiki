@@ -10,8 +10,7 @@ The first experiment in this case would be to test the functionalities of the pr
 1. Build prototype device and conduct tests; Target success rate: 80%
 2. Build 2nd prototype device and conduct tests; Target success rate: 90%
 
-Experiment 1:
-
+### Experiment 1:
 The experiment in this case would be to test the accuracy of the AI in our prototypes. 
 The main tool would be a prototype, which would include a conductor as well as other sensors to measure the heart beat and blood pressure of the pet, as well as our AI working at the edge to analyze data. 
 The goal is to get an 80% success rate.
