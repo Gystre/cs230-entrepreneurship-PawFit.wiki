@@ -11,6 +11,7 @@ The first experiment in this case would be to test the functionalities of the pr
 2. Build 2nd prototype device and conduct tests; Target success rate: 90%
 
 Experiment 1:
+
 The experiment in this case would be to test the accuracy of the AI in our prototypes. 
 The main tool would be a prototype, which would include a conductor as well as other sensors to measure the heart beat and blood pressure of the pet, as well as our AI working at the edge to analyze data. 
 The goal is to get an 80% success rate.
@@ -18,10 +19,10 @@ We hypothesize that >75% of the projected 25,000 manufactured collars will work 
 We intend to do the experiment in a similar fashion to Year 1 Q 1,2 but this time, on datasets from 1000 different animals, with the following sample distribution:
 ```
 500 cats - A 50% rural
-         -B 50% urban
+         - B 50% urban
 500 dogs - A 50% rural
-         -B 50% urban
-         -C 50% large breeds
+         - B 50% urban
+         - C 50% large breeds
          - D 50% small breeds
 With at least 25% intersection between A and C, A and D, B and C, B and D
 ```
@@ -60,15 +61,32 @@ Furthermore, we will ask a survey with specific/directed questions:
 1. Promote product on 5 platforms and secure 2 cooperations
 
 To test our OKRs for year 2, we would do the following two experiments.
+
 Experiment 1:
+
 The experiment in this case would be to do an analysis of the data on social media like facebook, and twitter. The tool we’ll use to create this experiment is data analyzation software. We hypothesize that the more likes, and comments the product will get, the more will be the demand for our product.
 
 We will look at the data and try to answer the following questions:
 1. What was the most effective social media platform?
-     a. Where did we get the most interaction?
-     b. Which platform brought the most traffic to our product website?
+     * Where did we get the most interaction?
+     * Which platform brought the most traffic to our product website?
 2. How many likes and comments each post got?
 3. What type of post received the most interactions?
+
+Experiment 2:
+
+The second experiment for this would be to analyze the effect of our tie-ups with partners. The main tool we will need for these experiments is software for data collection and analysis. The two kinds of partner entities would be those that collaborate with us in designing models and those that we cooperate with for selling the product. For both kinds of partners, the goal of the experiment is to find out which partnerships were the most successful and why. For the first kind, we will look at our data and examine the following questions:
+
+1. What function/feature was used most/ least?
+2. What designs/ models sold the most/ least?
+3. What was different about these models?
+4. What sizes were sold the most?
+5. How did popularity of models differ by geographical area and pet type? 
+
+For the second kind, we will ask the following questions:
+1. Which partner reported the greatest volume of sales?
+2. What were the differences in in-store product placement in the partner chains?
+3. What was the proportion of total footfall to products sold between different partners?
 
 
 # B. Priorities
