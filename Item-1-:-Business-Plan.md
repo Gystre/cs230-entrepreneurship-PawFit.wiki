@@ -30,7 +30,7 @@ Kyle is a student at California State University East Bay majoring in Computer S
 
 ## Jaishnoor
 
-<img src="https://user-images.githubusercontent.com/37854809/201179796-e53b9c84-0ef0-45bc-8139-b855bbda08cf.png" width="40%" />
+<img src="https://user-images.githubusercontent.com/37854809/202523208-58fd294e-19d1-43f6-9cdd-b48ac1204ece.jpg" width="40%" />
 
 Jaishnoor is a Computer Science major at California State University East Bay with a special interest in cybersecurity and game design. With six plus years of programming experience and a knack for isolating and removing bugs, Jaishnoor will not only be an integral part of the development team for PawFit, but also an indispensable core member of the startup thanks to leadership and organizational skills honed through real-life experiences.
 
